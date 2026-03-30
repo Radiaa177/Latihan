@@ -1,13 +1,10 @@
-# Program menghitung Luas Segitiga
-# Menggunakan operator aritmatika *, /, dan assignment =
+# Mengambil input dari user
+# Input dikonversi ke tipe data float agar bisa menerima angka desimal
+celsius = float(input("Masukkan suhu dalam Celsius: "))
 
-# Input data dari user
-alas = float(input("Masukkan alas: "))
-tinggi = float(input("Masukkan tinggi: "))
+# Mengimplementasikan rumus matematika: F = (C * 9/5) + 32
+# Menggunakan operator perkalian (*), pembagian (/), dan penjumlahan (+)
+fahrenheit = (celsius * 9/5) + 32
 
-# Proses hitung (Operator: * untuk kali, / untuk bagi)
-# Prioritas: Perkalian dan pembagian dilakukan dari kiri ke kanan
-luas = (alas * tinggi) / 2
-
-# Output hasil
-print("Luas segitiga adalah:", luas)
+# Menampilkan hasil perhitungan ke layar
+print(f"{celsius} derajat Celsius sama dengan {fahrenheit} derajat Fahrenheit.")
